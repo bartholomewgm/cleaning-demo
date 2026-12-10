@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Химчистка авто и уборка квартир в Краснотурьинске</title>
+<meta name="description" content="Прайс на химчистку салона авто и уборку комнат в Краснотурьинске.">
+<style>
+:root{color-scheme:light;--text:#211b2c;--muted:#62596c;--page:#f8f6fb;--card:#fff;--line:#e6e1ed;--accent:#6444d4;--scene:#ddd5ff;--pad:clamp(20px,4vw,48px)}
+body:has(#tab-home[aria-selected=true]){--accent:#3f631f;--scene:#e4f6b9}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}button{font:inherit}
+.wrap{width:min(1200px,calc(100% - 48px));margin-inline:auto}
+header{padding:21px 0}.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.wordmark{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.03em}.sparkle{display:grid;place-items:center;width:34px;height:34px;border-radius:11px;background:#d9ccff;font-size:23px}
+.city{color:var(--muted);font-size:.9rem;font-weight:650}
+main{padding-block:12px 64px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;width:max-content;max-width:100%;gap:5px;padding:5px;margin-bottom:16px;background:#ece8f2;border-radius:15px}
+.tabs button{border:0;border-radius:11px;padding:10px 18px;font-weight:720;color:#51465f;background:transparent;cursor:pointer;white-space:nowrap}
+.tabs button:hover{background:#f6f3fa}.tabs button[aria-selected=true]{background:white;color:var(--accent);box-shadow:0 2px 6px #241b3614}
+[hidden]{display:none!important}
+.hero{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;background:var(--scene);border-radius:29px;overflow:hidden;min-height:400px}
+.hero-copy{padding:var(--pad);position:relative;z-index:1}
+h1,h2,p{margin:0}h1{font-size:clamp(2.5rem,5.9vw,5.4rem);line-height:.98;letter-spacing:-.07em;font-weight:850;margin-bottom:16px}.hero p{color:#3f344e;max-width:26ch;font-size:clamp(1rem,1.65vw,1.22rem);margin-bottom:22px}
+.hero a{display:inline-block;background:var(--text);color:white;text-decoration:none;font-weight:700;border-radius:11px;padding:12px 18px}.hero a:hover{background:var(--accent)}
+.art{height:100%;min-height:0;display:grid;place-items:center;position:relative}
+.art canvas{display:block;width:100%;height:auto;object-fit:contain}
+.prices{padding-top:36px;scroll-margin-top:16px}.prices h2{font-size:clamp(1.7rem,3vw,2.4rem);letter-spacing:-.045em;line-height:1.1;margin-bottom:15px}
+.price-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.price-list li{min-height:90px;padding:15px 19px;background:var(--card);border:1px solid var(--line);border-radius:16px;display:grid;align-content:center;gap:4px}
+.price-list strong{font-size:1.25rem;font-weight:800;letter-spacing:-.035em;color:var(--accent);font-variant-numeric:tabular-nums}.price-list span{font-weight:620}
+footer{padding:20px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+@media(max-width:850px){.hero{min-height:320px}.price-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){.wrap{width:calc(100% - 28px)}header{padding:14px 0}.sparkle{width:29px;height:29px}.wordmark,.city{font-size:.82rem}main{padding-top:7px}.tabs{width:100%;margin-bottom:11px}.tabs button{padding:9px 5px;font-size:.88rem}.hero{grid-template-columns:1fr;border-radius:21px;min-height:0}.hero-copy{padding:25px 20px 0}.hero h1{max-width:12ch}.hero p{margin-bottom:13px}.art canvas{max-height:340px}.prices{padding-top:26px}.price-list{gap:7px}.price-list li{padding:11px;min-height:80px}}
+@media(max-width:360px){.header-inner{align-items:flex-start;flex-direction:column;gap:5px}.price-list{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.header-links{display:flex;align-items:center;gap:14px}.header-links a{font-size:.875rem;text-underline-offset:4px}
+.art canvas{aspect-ratio:1.55}.scene-fallback{padding:24px}.actions{display:flex;gap:10px;flex-wrap:wrap}.hero .secondary{background:#ffffff80;color:var(--text)}
+.booking{margin-top:42px;padding:var(--pad);display:grid;grid-template-columns:1fr 1.55fr;gap:28px;background:#fff;border:1px solid var(--line);border-radius:24px;scroll-margin-top:16px}
+.booking h2,.utility h1{font-size:clamp(1.9rem,4vw,3rem);line-height:1.06;letter-spacing:-.05em;margin:0 0 12px}.booking p,.utility p{color:var(--muted)}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.car-fields{grid-column:1/-1}
+label{display:grid;gap:5px;font-weight:650;font-size:.95rem}input,select{width:100%;min-width:0;font:inherit;color:var(--text);background:#faf9fc;border:1px solid #dcd5e6;border-radius:9px;padding:10px 11px}select{appearance:none;padding-right:25px;background-image:linear-gradient(45deg,transparent 50%,#51465f 50%),linear-gradient(135deg,#51465f 50%,transparent 50%);background-position:calc(100% - 13px) 50%,calc(100% - 8px) 50%;background-size:5px 5px;background-repeat:no-repeat}
+input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}.consent{display:flex;align-items:start;gap:8px;font-size:.88rem;font-weight:450;margin:15px 0}.consent input{width:auto;margin-top:4px}
+.primary,.outline{font:inherit;font-weight:700;cursor:pointer;border:1px solid transparent;border-radius:10px;padding:10px 15px}.primary{background:#2c2240;color:white}.outline{background:white;border-color:var(--line);color:var(--text)}button:disabled{opacity:.55;cursor:default}
+.message{margin-top:10px}.utility{max-width:900px;margin:20px auto 60px}.utility form{max-width:400px;display:grid;gap:12px;margin:20px 0}.utility .message{margin:12px 0}.admin-bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:15px 0}.booking-row{padding:15px;background:#fff;border:1px solid var(--line);border-radius:13px;margin:10px 0}.booking-row h2{font-size:1.12rem;margin:0 0 5px}.booking-row .actions{margin-top:10px}.status-pill{display:inline-block;margin:7px 0 0;font-size:.88rem;background:#eee7fa;padding:3px 8px;border-radius:6px;color:#42297c}
+@media(max-width:680px){.booking{grid-template-columns:1fr;gap:16px;margin-top:30px}.header-links{gap:7px}.header-links .city{display:none}.art canvas{max-height:none}}
+@media(max-width:430px){.fields,.car-fields{grid-template-columns:1fr}}
+
+:root{--text:#17191c;--muted:#535b65;--page:#f7f7f5;--card:#fff;--line:#dde0e3;--accent:#c51d2f}
+body:has(#tab-home[aria-selected=true]){--accent:#c51d2f}
+header{position:sticky;top:0;z-index:5;background:#f7f7f5ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:13px 0}
+.wordmark{letter-spacing:-.02em}.sparkle{background:var(--accent);color:white;border-radius:8px}
+.header-links a,.hero a{display:inline-flex;justify-content:center;align-items:center;min-height:44px;background:var(--accent);color:white;text-decoration:none;padding:9px 16px;border-radius:9px;font-weight:750}
+.header-links .owner-link{background:#24272a}.header-links a:hover,.hero a:hover,.primary:hover{background:#a41625}
+main{padding-top:27px}.tabs{border:1px solid var(--line);background:#ededeb;border-radius:11px;margin-bottom:26px}.tabs button{border-radius:8px;color:#434951}.tabs button[aria-selected=true]{color:var(--accent)}
+.hero{background:transparent;gap:clamp(20px,4vw,48px);min-height:0;border-radius:0;overflow:visible;grid-template-columns:1fr 1.22fr}.hero-copy{padding:10px 0}.hero h1{font-size:clamp(2.5rem,5.1vw,4.4rem);line-height:1.04;letter-spacing:-.05em}.hero p{color:var(--muted);max-width:37ch}
+.art{height:auto;min-width:0;background:radial-gradient(ellipse at 53% 34%,white,#e9ebed);border:1px solid #dfe2e4;border-radius:20px;overflow:hidden;padding-bottom:42px}
+.art canvas{aspect-ratio:1.46;touch-action:pan-y;cursor:grab;max-height:none}.art canvas:active{cursor:grabbing}
+.scene-tools{position:absolute;inset:auto 10px 8px;display:flex;align-items:center;justify-content:space-between;gap:8px}.scene-tools span{font-size:.77rem;color:#484f58}
+.prices{padding:25px;border-radius:18px;background:#1f242a;color:#fff;margin-top:31px;scroll-margin-top:94px}.prices h2{margin-bottom:20px}.price-list li{background:#2c333b;border-color:#404852;min-height:75px;border-radius:11px}.price-list strong{color:#fff}.price-list span{color:#e4e6e9}
+.booking{scroll-margin-top:94px}.primary{background:var(--accent)}.options{grid-column:1/-1;border:1px solid var(--line);border-radius:11px;padding:8px 11px 11px;margin:0;min-width:0}.options legend{font-weight:750;padding-inline:5px}.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.choice{display:flex;align-items:center;gap:8px;padding:7px 8px;background:#f5f5f4;border-radius:7px;font-size:.91rem;cursor:pointer}.choice:has(input:checked){background:#fbe7e9;color:#981323}.choice input{margin:0;width:17px;height:17px;accent-color:var(--accent)}
+@media(max-width:720px){.hero{grid-template-columns:1fr;gap:13px;padding:0}.tabs{margin-bottom:15px}.hero-copy{padding:5px 0}.hero h1{max-width:none}.art canvas{max-height:430px}.prices{padding:17px;margin-top:19px}}
+@media(max-width:380px){.scene-tools span{max-width:12ch}.header-inner{gap:7px}.header-links a{padding:7px 9px}.choices{grid-template-columns:1fr}}
+
+:root{color-scheme:dark;--text:#f2f4f6;--muted:#aeb6c1;--page:#141619;--card:#1d2126;--line:#393f47;--accent:#f47d83}
+body:has(#tab-home[aria-selected=true]){--accent:#f47d83}
+header{background:#141619ed}.wordmark,.city{color:var(--text)}.sparkle,.header-links a,.hero a,.primary{background:#c52639;color:#fff}
+.header-links .owner-link{background:#303740}.header-links a:hover,.hero a:hover,.primary:hover{background:#ab2030}
+.tabs{background:#24282e}.tabs button{color:#c3cad3}.tabs button:hover{background:#30363d}.tabs button[aria-selected=true]{background:#393137;color:#ff9ca2}
+.art{background:radial-gradient(ellipse at 53% 34%,#343c46,#21262d);border-color:#3e4650}
+.scene-tools span{color:#bec6d0}
+.prices{border:1px solid #3b424c;background:#1f242a}.booking,.booking-row,.outline{background:var(--card);border-color:var(--line)}
+input,select{background-color:#171a1e;border-color:#48505a;color:var(--text)}input::placeholder{color:#9ba4b0}
+.choice{background:#2b3037}.choice:has(input:checked){background:#43282e;color:#ffd2d4}
+.status-pill{background:#433039;color:#ffd2d4}.room-count{grid-column:1/-1;margin-top:8px;max-width:250px}
+
+.tabs{--switch-gap:6px;--switch-pad:6px;width:min(100%,220px);margin:0 auto 28px;position:relative;isolation:isolate;gap:var(--switch-gap);padding:var(--switch-pad);border-radius:16px;background:#20242a}
+.tabs::before{content:"";position:absolute;z-index:-1;inset:var(--switch-pad) auto var(--switch-pad) var(--switch-pad);width:calc((100% - var(--switch-pad) * 2 - var(--switch-gap)) / 2);border:1px solid #fa929755;border-radius:11px;background:#383038;box-shadow:0 2px 6px #0004;transition:transform 300ms cubic-bezier(.22,.74,.24,1)}
+.tabs:has(#tab-home[aria-selected=true])::before{transform:translateX(calc(100% + var(--switch-gap)))}
+.tabs button{position:relative;display:flex;align-items:center;justify-content:center;gap:9px;min-width:0;min-height:59px;padding:4px 8px;border-radius:11px;white-space:normal;line-height:1.2;text-align:left;transition:color 190ms ease}
+.tabs button:hover{background:#ffffff0b}
+.tabs button[aria-selected=true]{background:transparent;box-shadow:none;color:#ffaab0}
+.tab-model{width:63px;height:45px;flex-shrink:0;display:block}
+@media(max-width:445px){.tabs{margin-bottom:20px}.tabs button{gap:4px;font-size:.81rem;padding:3px 4px;justify-content:center}.tab-model{width:63px;height:45px}}
+@media(prefers-reduced-motion:reduce){.tabs::before,.tabs button{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap header-inner"><span class="wordmark"><span class="sparkle" aria-hidden="true">✦</span> Химчистка и уборка</span><div class="header-links"><span class="city">Краснотурьинск</span><a href="#booking">Записаться</a></div></div></header>
+<main class="wrap">
+<div class="tabs" role="tablist" aria-label="Виды услуг">
+<button id="tab-car" type="button" role="tab" aria-selected="true" aria-controls="panel-car" aria-label="Химчистка авто"><canvas class="tab-model" data-tab-model="car" width="126" height="90" aria-hidden="true"></canvas></button>
+<button id="tab-home" type="button" role="tab" aria-selected="false" aria-controls="panel-home" tabindex="-1" aria-label="Уборка квартир"><canvas class="tab-model" data-tab-model="room" width="126" height="90" aria-hidden="true"></canvas></button>
+</div>
+<section id="panel-car" role="tabpanel" aria-labelledby="tab-car">
+<div class="hero"><div class="hero-copy"><h1>Химчистка авто</h1><p>Выберите, что нужно почистить в салоне или багажнике, и запишитесь на удобное время.</p><div class="actions"><a href="#booking">Записаться</a></div></div><div class="art"><canvas id="scene-car" width="1000" height="640" role="img" aria-label="Анимация: мастер водит насадкой химчистки по сиденью машины."></canvas><div class="scene-tools"><span>Перетащите сцену для поворота</span></div></div></div>
+<section class="prices" id="prices-car" aria-labelledby="prices-car-title"><h2 id="prices-car-title">Цены на химчистку</h2><ul class="price-list">
+<li><span>Потолок</span><strong>1 500–2 000 ₽</strong></li>
+<li><span>Все сиденья</span><strong>2 000–3 000 ₽</strong></li>
+<li><span>Пол</span><strong>2 000–3 000 ₽</strong></li>
+<li><span>Пластик</span><strong>500–1 000 ₽</strong></li>
+<li><span>Дверные карты</span><strong>от 500 ₽</strong></li>
+<li><span>Багажник</span><strong>от 1 000 ₽</strong></li>
+</ul></section>
+</section>
+<section id="panel-home" role="tabpanel" aria-labelledby="tab-home" hidden>
+<div class="hero"><div class="hero-copy"><h1>Уборка квартир</h1><p>Выберите время для уборки комнаты в вашей квартире.</p><div class="actions"><a href="#booking">Записаться</a></div></div><div class="art"><canvas id="scene-home" width="1000" height="640" role="img" aria-label="Анимация: мастер пылесосит ковёр короткими проходами."></canvas><div class="scene-tools"><span>Перетащите сцену для поворота</span></div></div></div>
+<section class="prices" id="prices-home" aria-labelledby="prices-home-title"><h2 id="prices-home-title">Цены на уборку</h2><ul class="price-list"><li><span>Уборка одной комнаты</span><strong>от 3 000 ₽</strong></li></ul></section>
+</section>
+<section class="booking" id="booking" aria-labelledby="book-title">
+<div><h2 id="book-title">Оставить заявку</h2><p>Выберите услуги и удобное время. Запись подтверждает владелец.</p></div>
+<form id="booking-form">
+<div class="fields">
+<label>Имя<input name="name" autocomplete="given-name" required minlength="2" maxlength="60" placeholder="Например, Анна"></label>
+<label>Телефон<input name="phone" type="tel" autocomplete="tel" required maxlength="24" placeholder="+7 900 000-00-00"></label>
+
+<label>Дата и время в Краснотурьинске<input name="appointment" type="datetime-local" required></label>
+<div class="fields car-fields">
+<label>Марка авто<input name="make" maxlength="40" placeholder="Например, Kia"></label>
+<label>Модель авто<input name="model" maxlength="50" placeholder="Например, Rio"></label>
+</div><fieldset class="options"><legend>Услуги</legend><div class="choices" id="service-choices"></div><label class="room-count" hidden>Количество комнат<input name="rooms" type="number" inputmode="numeric" min="2" max="99" step="1" disabled></label></fieldset></div>
+<p>Демонстрационная форма. Введённые данные остаются на этой странице.</p>
+<button class="primary" type="submit">Отправить заявку</button>
+<p id="booking-message" class="message" aria-live="polite"></p>
+</form>
+</section>
+</main>
+<footer><div class="wrap">Химчистка и уборка · Краснотурьинск</div></footer>
+<script type="module" src="./scenes.js"></script>
+<script src="./public.js" defer></script>
+</body></html>
